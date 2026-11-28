@@ -1,17 +1,397 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Happy Birthday</title>
+<link rel="preload" href="birthday-assets/fraunces-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="birthday-assets/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="birthday-assets/spider-man-cake.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="birthday-assets/birthday.css">
+<script>
+  // Mark the template as local so the runtime can use it without refetching this page.
+  window.__resources = {};
+</script>
+<script defer src="birthday-assets/react.production.min.js"></script>
+<script defer src="birthday-assets/react-dom.production.min.js"></script>
+<script defer src="birthday-assets/design-runtime.js"></script>
+<meta name="hz:slide-selector" content=":not(x-dc)&gt;[data-canvas-width]">
+<meta name="hz:canvas-width" content="3623">
+<meta name="hz:canvas-height" content="8000">
 </head>
 <body>
-<a id="birthday-page" href="./Happy%20Birthday%20Page%20%E2%80%93%20Birthday%20page%20%281%29.html">Open the birthday page</a>
-<script>
-  const page = new URL(document.getElementById('birthday-page').href);
-  page.search = window.location.search;
-  page.hash = window.location.hash;
-  window.location.replace(page);
+<x-dc hidden>
+<div style="background: #EEF6DF; color: #1F2747; font-family: 'Nunito', sans-serif; width: 100%; box-sizing: border-box; overflow: hidden; {{ rootLock }}" data-canvas-width="3623" data-canvas-height="8000">
+<sc-if value="{{ cdLocked }}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 100; background: linear-gradient(160deg, #1F2747 0%, #596498 100%); color: #EEF6DF; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; overflow: auto; text-align: center">
+<sc-if value="{{ cdPhase1 }}" hint-placeholder-val="{{ true }}">
+<div style="max-width: 900px; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center">
+<p style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #D2E8AE">A surprise for Shanku</p>
+<h1 style="margin: 0; font-family: 'Fraunces', serif; font-size: 60px; font-weight: 600; line-height: 1.1">Something Magical Is Coming...</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: center"><div style="min-width: 110px; background: rgba(255,255,255,0.12); border: 2px solid rgba(238,246,223,0.35); border-radius: 24px; padding: 20px 16px; box-sizing: border-box"><p style="margin: 0; font-family: 'Fraunces', serif; font-size: min(64px, 7vh, 9vw); font-weight: 600; line-height: 1">{{ cdDays }}</p><p style="margin: 8px 0 0; font-size: 18px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #D2E8AE">days</p></div><div style="min-width: 110px; background: rgba(255,255,255,0.12); border: 2px solid rgba(238,246,223,0.35); border-radius: 24px; padding: 20px 16px; box-sizing: border-box"><p style="margin: 0; font-family: 'Fraunces', serif; font-size: min(64px, 7vh, 9vw); font-weight: 600; line-height: 1">{{ cdHours }}</p><p style="margin: 8px 0 0; font-size: 18px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #D2E8AE">hours</p></div><div style="min-width: 110px; background: rgba(255,255,255,0.12); border: 2px solid rgba(238,246,223,0.35); border-radius: 24px; padding: 20px 16px; box-sizing: border-box"><p style="margin: 0; font-family: 'Fraunces', serif; font-size: min(64px, 7vh, 9vw); font-weight: 600; line-height: 1">{{ cdMins }}</p><p style="margin: 8px 0 0; font-size: 18px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #D2E8AE">minutes</p></div><div style="min-width: 110px; background: rgba(255,255,255,0.12); border: 2px solid rgba(238,246,223,0.35); border-radius: 24px; padding: 20px 16px; box-sizing: border-box"><p style="margin: 0; font-family: 'Fraunces', serif; font-size: min(64px, 7vh, 9vw); font-weight: 600; line-height: 1">{{ cdSecs }}</p><p style="margin: 8px 0 0; font-size: 18px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #D2E8AE">seconds</p></div></div>
+<p style="margin: 0; font-size: 22px; opacity: 0.9">Come back on your birthday to unlock it.</p>
+</div>
+</sc-if>
+<sc-if value="{{ cdPhase2 }}" hint-placeholder-val="{{ false }}">
+<sc-for list="{{ fwParts }}" as="f" hint-placeholder-count="1"><div aria-hidden="true" style="{{ f.style }}"></div></sc-for>
+<div class="popin" style="position: relative; max-width: 900px; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center">
+<h1 style="margin: 0; font-family: 'Fraunces', serif; font-size: 72px; font-weight: 600; line-height: 1.1; color: #F8FBF1">Happy Birthday, Shanku!</h1>
+<p style="margin: 0; font-size: 26px">Your surprise is unlocked.</p>
+<div class="intro-art"><img src="birthday-assets/spider-man-cake.webp" alt="Spider-Man with a birthday cake" style="max-height:48svh"><div class="intro-sparkles" aria-hidden="true"><span style="--x:5%;--y:17%;--delay:-0.00s;--color:#F8FBF1">✦</span><span style="--x:15%;--y:36%;--delay:-0.26s;--color:#D2E8AE">✧</span><span style="--x:6%;--y:68%;--delay:-0.52s;--color:#FFDF9A">✦</span><span style="--x:14%;--y:83%;--delay:-0.78s;--color:#F8FBF1">✧</span><span style="--x:25%;--y:13%;--delay:-1.04s;--color:#D2E8AE">✦</span><span style="--x:36%;--y:4%;--delay:-1.30s;--color:#FFDF9A">✧</span><span style="--x:64%;--y:5%;--delay:-1.56s;--color:#F8FBF1">✦</span><span style="--x:75%;--y:15%;--delay:-0.00s;--color:#D2E8AE">✧</span><span style="--x:90%;--y:22%;--delay:-0.26s;--color:#FFDF9A">✦</span><span style="--x:95%;--y:47%;--delay:-0.52s;--color:#F8FBF1">✧</span><span style="--x:86%;--y:63%;--delay:-0.78s;--color:#D2E8AE">✦</span><span style="--x:92%;--y:82%;--delay:-1.04s;--color:#FFDF9A">✧</span><span style="--x:72%;--y:91%;--delay:-1.30s;--color:#F8FBF1">✦</span><span style="--x:26%;--y:91%;--delay:-1.56s;--color:#D2E8AE">✧</span><span style="--x:8%;--y:45%;--delay:-0.00s;--color:#FFDF9A">✦</span><span style="--x:96%;--y:10%;--delay:-0.26s;--color:#F8FBF1">✧</span></div></div>
+<button class="glit" sc-camel-on-click="{{ unlockSite }}" style="background: #D2E8AE; color: #1F2747; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 21px; padding: 16px 36px; border-radius: 999px">Open the surprise</button>
+</div>
+</sc-if>
+</div>
+</sc-if>
+<div aria-hidden="true" style="position: fixed; top: 0; left: 0; right: 0; height: 10px; z-index: 40; background: rgba(31,39,71,0.12)"><div style="{{ scrollBarStyle }}"></div></div>
+<div aria-hidden="true" style="position: fixed; top: 18px; right: 14px; z-index: 40; background: #1F2747; color: #EEF6DF; font-size: 15px; font-weight: 700; padding: 6px 14px; border-radius: 999px; max-width: 70%">{{ scrollMsg }}</div>
+<sc-if value="{{ showSurprise }}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 50; background: rgba(31,39,71,0.82); display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box">
+<div role="dialog" aria-label="A surprise for you" style="max-width: 640px; width: 100%; background: #EEF6DF; border-radius: 40px; padding: 40px 48px; max-height: 100%; overflow: auto; box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 24px; border: 6px solid #739CBD">
+<sc-if value="{{ sWish }}" hint-placeholder-val="{{ true }}">
+<div class="popin" style="display: flex; flex-direction: column; align-items: center; gap: 20px">
+<img src="birthday-assets/spider-man-cake.webp" alt="Spider-Man with a birthday cake and lit candles" style="width: 340px; max-width: 100%; filter: drop-shadow(0 8px 14px rgba(31,39,71,0.28)); height: auto">
+<p style="margin: 0; font-family: 'Fraunces', serif; font-size: 40px; font-weight: 600; line-height: 1.2; color: {{accent}}">Make a wish and blow the candles!</p>
+<button class="glit" sc-camel-on-click="{{ wishNext }}" style="background: #1F2747; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 18px 44px; border-radius: 999px">I made a wish</button>
+</div>
+</sc-if>
+<sc-if value="{{ sCat }}" hint-placeholder-val="{{ false }}">
+<div class="popin" style="display: flex; flex-direction: column; align-items: center; gap: 20px">
+<img src="birthday-assets/watch-cat.webp" alt="A cat pointing at its watch" style="width: 280px; max-width: 100%; filter: drop-shadow(0 8px 14px rgba(31,39,71,0.28)); height: auto">
+<p style="margin: 0; font-family: 'Fraunces', serif; font-size: 52px; font-weight: 600; line-height: 1.2; color: {{accent}}">Blow it, Shanku!</p>
+<button class="glit" sc-camel-on-click="{{ catNext }}" style="background: #1F2747; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 18px 44px; border-radius: 999px">Okay, okay</button>
+</div>
+</sc-if>
+<sc-if value="{{ sstep1 }}" hint-placeholder-val="{{ false }}">
+<div class="popin" style="display: flex; flex-direction: column; align-items: center; gap: 20px">
+<div style="position: relative; width: 340px; max-width: 100%">
+<sc-if value="{{ candlesLit }}" hint-placeholder-val="{{ true }}"><img src="birthday-assets/spider-man-cake.webp" alt="Spider-Man with a birthday cake and lit candles" style="width: 100%; display: block; filter: drop-shadow(0 8px 14px rgba(31,39,71,0.28)); height: auto"></sc-if>
+<sc-if value="{{ blown }}" hint-placeholder-val="{{ false }}"><img src="birthday-assets/candles-out.webp" alt="The same cake with the candles blown out" style="width: 100%; display: block; filter: drop-shadow(0 8px 14px rgba(31,39,71,0.28)); height: auto"><svg sc-camel-view-box="0 0 600 500" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%"><circle class="puff" cx="545.9" cy="53" r="9" fill="#B9C2CC" style="animation-delay: 0.00s"></circle><circle class="puff" cx="55.0" cy="54" r="9" fill="#B9C2CC" style="animation-delay: 0.08s"></circle><circle class="puff" cx="373.6" cy="233" r="9" fill="#B9C2CC" style="animation-delay: 0.16s"></circle><circle class="puff" cx="225.5" cy="234" r="9" fill="#B9C2CC" style="animation-delay: 0.24s"></circle><circle class="puff" cx="250.5" cy="237" r="9" fill="#B9C2CC" style="animation-delay: 0.32s"></circle><circle class="puff" cx="349.1" cy="238" r="9" fill="#B9C2CC" style="animation-delay: 0.40s"></circle><circle class="puff" cx="264.5" cy="242" r="9" fill="#B9C2CC" style="animation-delay: 0.48s"></circle><circle class="puff" cx="334.1" cy="242" r="9" fill="#B9C2CC" style="animation-delay: 0.56s"></circle><circle class="puff" cx="299.5" cy="253" r="9" fill="#B9C2CC" style="animation-delay: 0.64s"></circle></svg></sc-if>
+</div>
+<sc-if value="{{ candlesLit }}" hint-placeholder-val="{{ true }}"><p style="margin: 0; font-family: 'Fraunces', serif; font-size: 40px; font-weight: 600; line-height: 1.2; color: {{accent}}">Now blow them out!</p><button class="glit" sc-camel-on-click="{{ blow }}" style="background: #1F2747; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 18px 44px; border-radius: 999px">Blow the candles</button></sc-if>
+<sc-if value="{{ blown }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-family: 'Fraunces', serif; font-size: 40px; font-weight: 600; line-height: 1.2; color: {{accent}}">Wish made!</p><button class="glit" sc-camel-on-click="{{ surpriseNext }}" style="background: #1F2747; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 18px 44px; border-radius: 999px">Let's go</button></sc-if>
+</div>
+</sc-if>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ giftOpen }}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 60; background: rgba(31,39,71,0.85); display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; overflow: hidden">
+<sc-if value="{{ gift1 }}" hint-placeholder-val="{{ false }}">
+<sc-for list="{{ parts }}" as="p" hint-placeholder-count="1"><div aria-hidden="true" style="{{ p.style }}"></div></sc-for>
+</sc-if>
+<div role="dialog" aria-label="Your gift" style="position: relative; max-height: 100%; overflow: auto; max-width: 560px; width: 100%; background: #EEF6DF; border-radius: 40px; padding: 36px 40px; box-sizing: border-box; text-align: center; border: 6px solid #739CBD">
+<sc-if value="{{ gift1 }}" hint-placeholder-val="{{ false }}">
+<div class="popin" style="display: flex; flex-direction: column; align-items: center; gap: 20px">
+<img src="birthday-assets/party-cat.webp" alt="A cat with a party hat, balloons and a cake" style="width: 280px; max-width: 100%; filter: drop-shadow(0 8px 14px rgba(31,39,71,0.28)); height: auto">
+<p style="margin: 0; font-family: 'Fraunces', serif; font-size: 44px; font-weight: 600; color: {{accent}}">Happy Birthday!</p>
+<p style="margin: 0; font-size: 26px; line-height: 1.5">There is another gift. Do you want it?</p>
+<button class="glit" sc-camel-on-click="{{ next1 }}" style="background: #1F2747; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 18px 44px; border-radius: 999px">Yes please</button>
+</div>
+</sc-if>
+<sc-if value="{{ gift2 }}" hint-placeholder-val="{{ false }}">
+<div class="popin" style="display: flex; flex-direction: column; align-items: center; gap: 20px">
+<img src="birthday-assets/flower-garland.webp" alt="A little girl in an orange dress and a flower garland" style="width: min(260px, 32vh); max-width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: #FFFFFF; border-radius: 28px; border: 6px solid #739CBD; display: block">
+<p style="margin: 0; font-size: 26px; line-height: 1.5">I am the biggest gift you already have.</p>
+<p style="margin: 0; font-size: 26px; line-height: 1.5">But still, there is one more gift.</p>
+<button class="glit" sc-camel-on-click="{{ next2 }}" style="background: #1F2747; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 18px 44px; border-radius: 999px">Show me</button>
+</div>
+</sc-if>
+<sc-if value="{{ gift3 }}" hint-placeholder-val="{{ false }}">
+<div class="popin" style="display: flex; flex-direction: column; align-items: center; gap: 20px">
+<img src="birthday-assets/wallet-kitten.webp" alt="A crying kitten holding an empty wallet" style="width: 200px; max-width: 100%; filter: drop-shadow(0 8px 14px rgba(31,39,71,0.28)); height: auto">
+<p style="margin: 0; font-size: 26px; line-height: 1.5">That is it. Let me get rich and buy you a gift.</p>
+<button class="glit" sc-camel-on-click="{{ giftClose }}" style="background: #1F2747; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 18px 44px; border-radius: 999px">Okay, I will wait</button>
+</div>
+</sc-if>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ pcOpenOn }}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 70; background: rgba(31,39,71,0.85); display: flex; align-items: center; justify-content: center; padding: 16px; box-sizing: border-box; overflow: auto">
+<div class="popin" role="dialog" aria-label="Passcode" style="background: #EEF6DF; border-radius: 32px; padding: 24px 28px; width: min(360px, 92vw); box-sizing: border-box; text-align: center; border: 6px solid #739CBD; display: flex; flex-direction: column; align-items: center; gap: 12px">
+<p style="margin: 0; font-family: 'Fraunces', serif; font-size: 32px; font-weight: 600; color: {{accent}}">Secret passcode</p>
+<p style="margin: 0; font-size: 18px">Enter the 5 digits to open the letter.</p>
+<div style="display: flex; gap: 12px; justify-content: center"><sc-for list="{{ pcDots }}" as="d" hint-placeholder-count="5"><div style="{{ d.style }}"></div></sc-for></div>
+<sc-if value="{{ pcHasErr }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 18px; font-weight: 700; color: {{accent}}">{{ pcErr }}</p></sc-if>
+<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; width: 100%"><sc-for list="{{ pcKeys }}" as="k" hint-placeholder-count="3"><button sc-camel-on-click="{{ k.press }}" style="height: 56px; border-radius: 16px; border: 0; background: #D2E8AE; color: #1F2747; font-size: 24px; font-weight: 700; cursor: pointer; font-family: inherit">{{ k.label }}</button></sc-for></div>
+<button sc-camel-on-click="{{ pcCancel }}" style="background: none; border: 0; cursor: pointer; font-family: inherit; font-size: 18px; font-weight: 700; text-decoration: underline; color: #1F2747">Cancel</button>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ letterOpen }}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 60; background: rgba(31,39,71,0.85); display: flex; align-items: center; justify-content: flex-start; padding: 16px 24px; box-sizing: border-box; flex-direction: column; gap: 14px; overflow: auto">
+<button class="glit" sc-camel-on-click="{{ closeLetter }}" style="background: #1F2747; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 20px; padding: 10px 28px; border-radius: 999px; order: 2">Close the letter</button>
+<div class="popin letter-paper" role="dialog" aria-label="My letter" style="order:1">
+<div class="letter-text" role="region" aria-label="Letter text" tabindex="0">
+<p style="margin: 0 0 10px">Hihhheeieheiii 😏</p>
+<p style="margin: 0 0 10px">Enik love letter thanilelum njn love letter tharum keta ath agane , Happy birthday to you njn  kore divasay ee sanam indakan nokan kore pani cheyth kore sanoke include aki pashe link indakan patunila so njn giveup cheyth  , pashe enik nine ishtalatta keta muthukan ayyy ayoo 21 legal age to get married ketiyalo ang 🥹🫣.pine onadala onula shoo letter oke ezhuthana ena paniya😭 bday akumpo nammalde 2 month anniversary kazhiyum ale time oke petan pone keta Enalum enik nine ishtala but I still miss you bruhhhhhhhhhhhh, iloveyou bruhhhhhh I wish I can celebrate every birthdays with you enik cake oke vagi vanon oke ind nadakun thonunila planning matram mikavarum baki akum enalum still enim birthday s edalo 22 nd birthday k pidikam alle don't be sad Ninak njn ele nakule eni nammak ela birthday um orumich akoshikata ponnah keta I loveyou umahhah maybe the only good thing that happend in 2026 is you and eth indayalum kude indakum okey pashe enik nine ishtala enalum  enik paper il oke ezhuthanam en inday aesthetic ayit time ela exam ale sanagalum ela</p>
+<p style="margin: 0 0 10px">Ahhh whatever letter ezhuthan paranjit kada parayana mosham ahn apo bye wishing my baby a happiest birthday 😒💗💩</p>
+<p style="margin: 0">Forever annoying you,<br>With lots of love (and kurach ishtakked).</p>
+</div>
+</div>
+</div>
+</sc-if>
+<div class="pg birthday-intro" style="max-width: 1400px; margin: 0 auto; padding: 20px 24px; gap: min(20px, 2.4vh); text-align: center; position: relative">
+<h1 style="margin: 0; font-family: 'Fraunces', serif; font-size: min(120px, 12.5vh, 12vw); line-height: 1.02; font-weight: 400; position: relative; color: #1f2747">Happy Birthday,</h1>
+<div class="intro-art"><img src="birthday-assets/spider-man-cake.webp" alt="Spider-Man with a birthday cake and lit candles"><div class="intro-sparkles" aria-hidden="true"><span style="--x:5%;--y:17%;--delay:-0.00s;--color:#596498">✦</span><span style="--x:15%;--y:36%;--delay:-0.26s;--color:#447D51">✧</span><span style="--x:6%;--y:68%;--delay:-0.52s;--color:#9B651D">✦</span><span style="--x:14%;--y:83%;--delay:-0.78s;--color:#596498">✧</span><span style="--x:25%;--y:13%;--delay:-1.04s;--color:#447D51">✦</span><span style="--x:36%;--y:4%;--delay:-1.30s;--color:#9B651D">✧</span><span style="--x:64%;--y:5%;--delay:-1.56s;--color:#596498">✦</span><span style="--x:75%;--y:15%;--delay:-0.00s;--color:#447D51">✧</span><span style="--x:90%;--y:22%;--delay:-0.26s;--color:#9B651D">✦</span><span style="--x:95%;--y:47%;--delay:-0.52s;--color:#596498">✧</span><span style="--x:86%;--y:63%;--delay:-0.78s;--color:#447D51">✦</span><span style="--x:92%;--y:82%;--delay:-1.04s;--color:#9B651D">✧</span><span style="--x:72%;--y:91%;--delay:-1.30s;--color:#596498">✦</span><span style="--x:26%;--y:91%;--delay:-1.56s;--color:#447D51">✧</span><span style="--x:8%;--y:45%;--delay:-0.00s;--color:#9B651D">✦</span><span style="--x:96%;--y:10%;--delay:-0.26s;--color:#596498">✧</span></div></div>
+<button class="glit" sc-camel-on-click="{{ openSurprise }}" style="margin-top: clamp(18px, 4svh, 38px); background: {{accent}}; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 21px; padding: 15px 34px; border-radius: 999px">Open the surprise</button>
+</div>
+<div aria-hidden="true" style="background: #EEF6DF; line-height: 0"><svg sc-camel-view-box="0 0 1440 70" sc-camel-preserve-aspect-ratio="none" width="100%" height="56" style="display: block"><path d="M0 35 C180 0 360 70 540 35 C720 0 900 70 1080 35 C1260 0 1350 20 1440 35 V70 H0 Z" fill="#D2E8AE"></path></svg></div>
+<div style="background: #D2E8AE"><div class="pg" style="padding: 24px"><img src="birthday-assets/hugging-monkeys.webp" alt="Two baby monkeys hugging, one in a party hat" style="width: min(480px, 58vh, 85vw); max-width: 100%; transform: rotate(-3deg); filter: drop-shadow(0 8px 14px rgba(31,39,71,0.28)); height: auto"></div></div>
+<div aria-hidden="true" style="background: #D2E8AE; line-height: 0"><svg sc-camel-view-box="0 0 1440 70" sc-camel-preserve-aspect-ratio="none" width="100%" height="56" style="display: block"><path d="M0 20 C240 70 480 0 720 35 C960 70 1200 0 1440 30 V70 H0 Z" fill="#B3DCD6"></path></svg></div>
+<div style="background: #B3DCD6">
+<div class="pg" style="max-width: 1240px; margin: 0 auto; padding: 24px; gap: 14px; text-align: center">
+<div class="gift-row"><button sc-camel-on-click="{{ openGift }}" aria-label="Open your gift" style="background: none; border: 0; cursor: pointer; padding: 0"><div class="gshake"><div class="gift-illustration">
+<svg sc-camel-view-box="0 0 340 340" width="100%" height="100%" aria-hidden="true" style="position: absolute; left: 0; top: 0"><filter id="bl2" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur sc-camel-std-deviation="4"></feGaussianBlur></filter><circle cx="170" cy="170" r="142" fill="#D2E8AE" opacity="0.4"></circle><ellipse cx="170" cy="298" rx="150" ry="24" fill="#B3DCD6" opacity="0.85"></ellipse><ellipse cx="170" cy="298" rx="150" ry="24" fill="none" stroke="#F8FBF1" stroke-width="2" opacity="0.8"></ellipse><ellipse cx="170" cy="298" rx="108" ry="15" fill="none" stroke="#F8FBF1" stroke-width="1.5" opacity="0.5"></ellipse><ellipse cx="176" cy="300" rx="112" ry="10" fill="#1F2747" opacity="0.32" filter="url(#bl2)"></ellipse><circle cx="26" cy="150" r="4" fill="#739CBD"></circle><circle cx="314" cy="156" r="3.5" fill="#D2E8AE"></circle><circle cx="36" cy="232" r="3" fill="#F8FBF1"></circle><circle cx="306" cy="214" r="4" fill="#B3DCD6"></circle><circle cx="58" cy="96" r="3" fill="#D2E8AE"></circle><circle cx="288" cy="60" r="3" fill="#739CBD"></circle></svg>
+<img src="birthday-assets/blue-gift.webp" alt="A blue watercolor gift box with a big bow" style="position: absolute; left: 50%; bottom: 4%; width: 98%; height: 94%; object-fit: contain; transform: translateX(-50%)">
+<svg sc-camel-view-box="0 0 340 340" width="100%" height="100%" aria-hidden="true" style="position: absolute; left: 0; top: 0; pointer-events: none"><g class="tw" style="animation-delay: 0s"><path transform="translate(40 56)" d="M0 -9 L2.5 -2.5 L9 0 L2.5 2.5 L0 9 L-2.5 2.5 L-9 0 L-2.5 -2.5Z" fill="#F8FBF1"></path></g><g class="tw" style="animation-delay: 0.5s"><path transform="translate(300 92)" d="M0 -9 L2.5 -2.5 L9 0 L2.5 2.5 L0 9 L-2.5 2.5 L-9 0 L-2.5 -2.5Z" fill="#B3DCD6"></path></g><g class="tw" style="animation-delay: 1s"><path transform="translate(270 30)" d="M0 -9 L2.5 -2.5 L9 0 L2.5 2.5 L0 9 L-2.5 2.5 L-9 0 L-2.5 -2.5Z" fill="#F8FBF1"></path></g><g class="tw" style="animation-delay: 1.4s"><path transform="translate(66 22)" d="M0 -9 L2.5 -2.5 L9 0 L2.5 2.5 L0 9 L-2.5 2.5 L-9 0 L-2.5 -2.5Z" fill="#D2E8AE"></path></g></svg>
+</div></div><span class="gift-label">Open the gift</span></button></div>
+</div>
+</div>
+<div aria-hidden="true" style="background: #B3DCD6; line-height: 0"><svg sc-camel-view-box="0 0 1440 70" sc-camel-preserve-aspect-ratio="none" width="100%" height="56" style="display: block"><path d="M0 45 C200 5 400 65 600 30 C800 0 1000 60 1200 30 C1300 15 1380 25 1440 40 V70 H0 Z" fill="#EEF6DF"></path></svg></div>
+<div class="pg" style="max-width: 1200px; margin: 0 auto; padding: 24px; gap: min(24px, 2.6vh); text-align: center">
+<div class="love-panel"><img src="birthday-assets/side-eye-toddler.webp" alt="A toddler in a yellow shirt looking sideways" class="love-photo"><div class="love-copy">
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-size: min(64px, 7vh, 9vw); font-weight: 600; text-align: center">Do you love me?</h2>
+<sc-if value="{{ loveAsk }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; gap: clamp(12px, 4vw, 48px); align-items: center; justify-content: center; min-height: 92px; width: 100%">
+<button class="glit" sc-camel-on-click="{{ loveYes }}" style="background: {{accent}}; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 18px 44px; border-radius: 999px; font-size: 28px; {{ yesStyle }}">Yes</button>
+<div style="{{ noStyle }}">
+<button class="glit" sc-camel-on-click="{{ loveNo }}" style="background: #F8FBF1; color: #1F2747; border: 3px solid #1F2747; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 15px 44px; border-radius: 999px">No</button>
+<sc-if value="{{ showSpider }}" hint-placeholder-val="{{ false }}"><div aria-hidden="true" class="spin" style="position: absolute; left: 50%; top: 50%; width: 0; height: 0"><div style="position: absolute; left: 130px; top: 0; width: 0; height: 0"><div class="spin back" style="position: absolute; left: 0; top: 0; width: 0; height: 0"><div class="flipx" style="position: absolute; left: -45px; top: -35px"><img src="birthday-assets/spider-man.webp" alt="" style="width: 90px; height: auto; filter: drop-shadow(0 4px 6px rgba(31,39,71,0.3))"></div></div></div></div></sc-if>
+</div>
+<sc-if value="{{ showMasha }}" hint-placeholder-val="{{ false }}"><div class="popin" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 20px"><img src="birthday-assets/masha.webp" alt="Masha shrugging" style="width: min(170px, 18vh); max-width: 100%; filter: drop-shadow(0 8px 14px rgba(31,39,71,0.28)); height: auto"><p style="margin: 0; font-size: 28px; font-weight: 700">Seriously? Just press Yes.</p></div></sc-if>
+</div>
+</sc-if>
+<sc-if value="{{ loveDone }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-family: 'Fraunces', serif; font-size: min(64px, 7vh, 9vw); font-weight: 600; color: {{accent}}">I knew it.</p>
+<p style="margin: 0; font-size: 28px">I love you more.</p>
+</sc-if>
+</div></div>
+</div>
+<div class="birthday-wave" aria-hidden="true" style="background:#EEF6DF"><svg sc-camel-view-box="0 0 1440 70" sc-camel-preserve-aspect-ratio="none"><path d="M0 36 C220 4 430 62 720 34 C1000 6 1240 54 1440 32 V70 H0 Z" fill="#DCEAF4"></path></svg></div>
+<div style="background:#DCEAF4">
+<div class="pg" style="max-width: 1200px; margin: 0 auto; padding: 24px; gap: min(20px, 2.4vh)">
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-size: min(64px, 7vh, 9vw); font-weight: 600; text-align: center">Our 11:11</h2>
+<img src="birthday-assets/palm-trees.webp" alt="The two of us smiling under palm trees" class="wish-photo">
+</div>
+</div>
+<div class="birthday-wave" aria-hidden="true" style="background:#DCEAF4"><svg sc-camel-view-box="0 0 1440 70" sc-camel-preserve-aspect-ratio="none"><path d="M0 36 C220 4 430 62 720 34 C1000 6 1240 54 1440 32 V70 H0 Z" fill="#FFF2DE"></path></svg></div>
+<div style="background:#FFF2DE">
+<div class="pg" style="max-width: 1100px; margin: 0 auto; padding: 24px; gap: 14px; text-align: center">
+<div class="wish-cake {{ cakePictureState }}"><img src="birthday-assets/birthday-cake.jpeg" alt="A vintage birthday cake with seven candles"><sc-if value="{{ cakeOutOn }}"><svg class="cake-smoke" sc-camel-view-box="0 0 100 100" aria-hidden="true"><circle class="puff" cx="35" cy="21" r="1.1" fill="#718391" style="animation-delay:0.0s"></circle><circle class="puff" cx="41.5" cy="19" r="1.1" fill="#718391" style="animation-delay:0.08s"></circle><circle class="puff" cx="44" cy="21" r="1.1" fill="#718391" style="animation-delay:0.16s"></circle><circle class="puff" cx="49" cy="19" r="1.1" fill="#718391" style="animation-delay:0.24s"></circle><circle class="puff" cx="55" cy="21" r="1.1" fill="#718391" style="animation-delay:0.32s"></circle><circle class="puff" cx="61" cy="20" r="1.1" fill="#718391" style="animation-delay:0.4s"></circle><circle class="puff" cx="65.7" cy="21" r="1.1" fill="#718391" style="animation-delay:0.48s"></circle></svg></sc-if></div>
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-size: min(64px, 7vh, 9vw); font-weight: 600; text-align: center">Make a wish and blow the candles!</h2>
+<sc-if value="{{ cakeLit }}" hint-placeholder-val="{{ true }}"><p style="margin: 0; font-size: 24px">Think of something you hope for, then blow out the candles. Keep your wish to yourself.</p></sc-if>
+<sc-if value="{{ cakeLit }}" hint-placeholder-val="{{ true }}"><button class="glit" sc-camel-on-click="{{ blowCake }}" style="background: {{accent}}; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 18px 44px; border-radius: 999px">Blow the candles</button></sc-if>
+<sc-if value="{{ cakeOutOn }}" hint-placeholder-val="{{ false }}"><div class="popin" style="display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center"><sc-if value="{{ cakeOutOn }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" class="wish-sparkles">✦ ✧ ✦</span></sc-if><p role="status" style="margin: 0; font-family: 'Fraunces', serif; font-size: 44px; font-weight: 600; color: {{accent}}">Wish made!</p><p style="margin: 0; font-size: 22px">I hope it comes true.</p><button class="glit" sc-camel-on-click="{{ relight }}" style="background: #1F2747; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 18px 44px; border-radius: 999px">Light them again</button></div></sc-if>
+</div>
+</div>
+<div class="birthday-wave" aria-hidden="true" style="background:#FFF2DE"><svg sc-camel-view-box="0 0 1440 70" sc-camel-preserve-aspect-ratio="none"><path d="M0 36 C220 4 430 62 720 34 C1000 6 1240 54 1440 32 V70 H0 Z" fill="#D2E8AE"></path></svg></div>
+<div style="background:#D2E8AE">
+<div class="pg" style="padding: 24px"><img class="shrek-picture" src="birthday-assets/birthday-shrek.webp" alt="Shrek wearing a birthday hat"></div>
+</div>
+<div class="birthday-wave" aria-hidden="true" style="background:#D2E8AE"><svg sc-camel-view-box="0 0 1440 70" sc-camel-preserve-aspect-ratio="none"><path d="M0 36 C220 4 430 62 720 34 C1000 6 1240 54 1440 32 V70 H0 Z" fill="#EEF6DF"></path></svg></div>
+<div class="pg" style="max-width: 1100px; margin: 0 auto; padding: 20px 24px; gap: 12px; text-align: center">
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-size: min(64px, 7vh, 9vw); font-weight: 600; text-align: center">Spin the wheel</h2>
+<p style="margin: 0; font-size: 24px">Spin for your birthday prize. No refunds.</p>
+<div class="wheel-panel">
+<svg sc-camel-view-box="0 0 1000 560" sc-camel-preserve-aspect-ratio="none" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none"><g class="tw" style="animation-delay: 0s"><path transform="translate(40 40) scale(1.6)" d="M0 -9 L2.5 -2.5 L9 0 L2.5 2.5 L0 9 L-2.5 2.5 L-9 0 L-2.5 -2.5Z" fill="#F8FBF1"></path></g><g class="tw" style="animation-delay: 0.6s"><path transform="translate(960 60) scale(1.4)" d="M0 -9 L2.5 -2.5 L9 0 L2.5 2.5 L0 9 L-2.5 2.5 L-9 0 L-2.5 -2.5Z" fill="#596498"></path></g><g class="tw" style="animation-delay: 1.1s"><path transform="translate(80 520) scale(1.2)" d="M0 -9 L2.5 -2.5 L9 0 L2.5 2.5 L0 9 L-2.5 2.5 L-9 0 L-2.5 -2.5Z" fill="#739CBD"></path></g><g class="tw" style="animation-delay: 0.3s"><path transform="translate(930 500) scale(1.7)" d="M0 -9 L2.5 -2.5 L9 0 L2.5 2.5 L0 9 L-2.5 2.5 L-9 0 L-2.5 -2.5Z" fill="#F8FBF1"></path></g><g class="tw" style="animation-delay: 0.9s"><path transform="translate(500 24) scale(1.1)" d="M0 -9 L2.5 -2.5 L9 0 L2.5 2.5 L0 9 L-2.5 2.5 L-9 0 L-2.5 -2.5Z" fill="#447D51"></path></g></svg>
+<div class="wheel-controls">
+<div style="width: 100%; display: flex; flex-direction: column; align-items: center; filter: drop-shadow(0 16px 24px rgba(31,39,71,0.3))"><svg width="46" height="46" sc-camel-view-box="0 0 40 40" aria-hidden="true" style="margin-bottom: -22px; position: relative; z-index: 1"><path d="M20 40 L4 10 Q20 -4 36 10 Z" fill="#F8FBF1" stroke="#1F2747" stroke-width="3"></path></svg><div style="{{ wheelStyle }}"><svg sc-camel-view-box="-172 -172 344 344" width="100%" aria-hidden="true"><circle r="168" fill="#1F2747"></circle><circle r="162" fill="none" stroke="#D2E8AE" stroke-width="2" opacity="0.7"></circle><circle cx="0.0" cy="-156.0" r="4.5" fill="#D2E8AE"></circle><circle cx="48.2" cy="-148.4" r="4.5" fill="#F8FBF1" class="tw"></circle><circle cx="91.7" cy="-126.2" r="4.5" fill="#D2E8AE"></circle><circle cx="126.2" cy="-91.7" r="4.5" fill="#F8FBF1" class="tw"></circle><circle cx="148.4" cy="-48.2" r="4.5" fill="#D2E8AE"></circle><circle cx="156.0" cy="-0.0" r="4.5" fill="#F8FBF1" class="tw"></circle><circle cx="148.4" cy="48.2" r="4.5" fill="#D2E8AE"></circle><circle cx="126.2" cy="91.7" r="4.5" fill="#F8FBF1" class="tw"></circle><circle cx="91.7" cy="126.2" r="4.5" fill="#D2E8AE"></circle><circle cx="48.2" cy="148.4" r="4.5" fill="#F8FBF1" class="tw"></circle><circle cx="0.0" cy="156.0" r="4.5" fill="#D2E8AE"></circle><circle cx="-48.2" cy="148.4" r="4.5" fill="#F8FBF1" class="tw"></circle><circle cx="-91.7" cy="126.2" r="4.5" fill="#D2E8AE"></circle><circle cx="-126.2" cy="91.7" r="4.5" fill="#F8FBF1" class="tw"></circle><circle cx="-148.4" cy="48.2" r="4.5" fill="#D2E8AE"></circle><circle cx="-156.0" cy="0.0" r="4.5" fill="#F8FBF1" class="tw"></circle><circle cx="-148.4" cy="-48.2" r="4.5" fill="#D2E8AE"></circle><circle cx="-126.2" cy="-91.7" r="4.5" fill="#F8FBF1" class="tw"></circle><circle cx="-91.7" cy="-126.2" r="4.5" fill="#D2E8AE"></circle><circle cx="-48.2" cy="-148.4" r="4.5" fill="#F8FBF1" class="tw"></circle><path d="M0 0 L0.0 -146.0 A146 146 0 0 1 85.82 -118.12 Z" fill="#596498" stroke="#1F2747" stroke-width="1.5"></path><text transform="rotate(-72)" x="46" y="5" font-size="14" font-weight="700" fill="#EEF6DF">A hug</text><path d="M0 0 L85.82 -118.12 A146 146 0 0 1 138.85 -45.12 Z" fill="#B3DCD6" stroke="#1F2747" stroke-width="1.5"></path><text transform="rotate(-36)" x="46" y="5" font-size="14" font-weight="700" fill="#1F2747">Food on me</text><path d="M0 0 L138.85 -45.12 A146 146 0 0 1 138.85 45.12 Z" fill="#739CBD" stroke="#1F2747" stroke-width="1.5"></path><text transform="rotate(0)" x="46" y="5" font-size="14" font-weight="700" fill="#1F2747">Roast Sneha</text><path d="M0 0 L138.85 45.12 A146 146 0 0 1 85.82 118.12 Z" fill="#D2E8AE" stroke="#1F2747" stroke-width="1.5"></path><text transform="rotate(36)" x="46" y="5" font-size="14" font-weight="700" fill="#1F2747">Nothing</text><path d="M0 0 L85.82 118.12 A146 146 0 0 1 0.0 146.0 Z" fill="#447D51" stroke="#1F2747" stroke-width="1.5"></path><text transform="rotate(72)" x="46" y="5" font-size="14" font-weight="700" fill="#EEF6DF">Movie night</text><path d="M0 0 L0.0 146.0 A146 146 0 0 1 -85.82 118.12 Z" fill="#F8FBF1" stroke="#1F2747" stroke-width="1.5"></path><text transform="rotate(108)" x="46" y="5" font-size="14" font-weight="700" fill="#1F2747">A kiss</text><path d="M0 0 L-85.82 118.12 A146 146 0 0 1 -138.85 45.12 Z" fill="#8E9BD0" stroke="#1F2747" stroke-width="1.5"></path><text transform="rotate(144)" x="46" y="5" font-size="14" font-weight="700" fill="#1F2747">1 fry</text><path d="M0 0 L-138.85 45.12 A146 146 0 0 1 -138.85 -45.12 Z" fill="#C9DBEA" stroke="#1F2747" stroke-width="1.5"></path><text transform="rotate(180)" x="46" y="5" font-size="14" font-weight="700" fill="#1F2747">Spin again</text><path d="M0 0 L-138.85 -45.12 A146 146 0 0 1 -85.82 -118.12 Z" fill="#5BA39B" stroke="#1F2747" stroke-width="1.5"></path><text transform="rotate(216)" x="46" y="5" font-size="14" font-weight="700" fill="#1F2747">First date!</text><path d="M0 0 L-85.82 -118.12 A146 146 0 0 1 -0.0 -146.0 Z" fill="#EEF6DF" stroke="#1F2747" stroke-width="1.5"></path><text transform="rotate(252)" x="46" y="5" font-size="14" font-weight="700" fill="#1F2747">Back rub</text><circle r="26" fill="#1F2747"></circle><circle r="19" fill="#D2E8AE"></circle><path d="M0 -11 L3 -3 L11 -3 L5 2 L7 10 L0 5 L-7 10 L-5 2 L-11 -3 L-3 -3 Z" fill="#596498"></path></svg></div></div>
+<button sc-camel-on-click="{{ spinWheel }}" style="background: {{accent}}; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 18px 44px; border-radius: 999px">{{ wheelBtn }}</button>
+<sc-if value="{{ wheelShow }}" hint-placeholder-val="{{ false }}"><div class="popin" style="background: #F8FBF1; border: 3px dashed {{accent}}; border-radius: 24px; padding: 20px 28px; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center; gap: 8px"><p style="margin: 0; font-family: 'Fraunces', serif; font-size: 38px; font-weight: 600; line-height: 1.2; color: {{accent}}">{{ wheelTitle }}</p><p style="margin: 0; font-size: 22px">{{ wheelNote }}</p></div></sc-if>
+</div>
+<img src="birthday-assets/wheel-character.webp" alt="A cool character in sunglasses pointing at the wheel" class="bob wheel-picture">
+</div>
+</div>
+<div aria-hidden="true" style="background: #EEF6DF; line-height: 0"><svg sc-camel-view-box="0 0 1440 70" sc-camel-preserve-aspect-ratio="none" width="100%" height="56" style="display: block"><path d="M0 20 C240 70 480 0 720 35 C960 70 1200 0 1440 30 V70 H0 Z" fill="#B3DCD6"></path></svg></div>
+<div style="background: #B3DCD6">
+<div class="pg" style="max-width: 900px; margin: 0 auto; padding: 24px; gap: 14px; text-align: center">
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-size: min(64px, 7vh, 9vw); font-weight: 600; text-align: center">I am writing you a letter</h2>
+<p style="margin: 0; font-size: 26px; line-height: 1.5">It is still on its way, but you can peek.</p>
+<button class="glit" sc-camel-on-click="{{ openLetter }}" style="background: {{accent}}; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 18px 44px; border-radius: 999px">Open my letter</button>
+</div>
+</div>
+<div aria-hidden="true" style="background: #B3DCD6; line-height: 0"><svg sc-camel-view-box="0 0 1440 70" sc-camel-preserve-aspect-ratio="none" width="100%" height="56" style="display: block"><path d="M0 45 C200 5 400 65 600 30 C800 0 1000 60 1200 30 C1300 15 1380 25 1440 40 V70 H0 Z" fill="#D2E8AE"></path></svg></div>
+<div style="background: #D2E8AE">
+<div class="pg" style="max-width: 1000px; margin: 0 auto; padding: 24px; flex-direction: row; flex-wrap: wrap; gap: 32px; justify-content: center; align-items: center">
+<sc-if value="{{ workAsk }}" hint-placeholder-val="{{ true }}"><img src="birthday-assets/grumpy-cat.webp" alt="A grumpy tabby cat raising a paw" style="width: min(260px, 32vh); max-width: 100%; filter: drop-shadow(0 8px 14px rgba(31,39,71,0.28)); height: auto"></sc-if>
+<sc-if value="{{ workDone }}" hint-placeholder-val="{{ false }}"><img src="birthday-assets/rose-kitten.webp" alt="A shy kitten holding out a rose" style="width: min(260px, 32vh); max-width: 100%; filter: drop-shadow(0 8px 14px rgba(31,39,71,0.28)); height: auto"></sc-if>
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; align-items: center; gap: 20px; align-items: flex-start; gap: 28px">
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-size: min(64px, 7vh, 9vw); font-weight: 600; text-align: center; text-align: left">Do you like my work?</h2>
+<sc-if value="{{ workAsk }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center">
+<button class="glit" sc-camel-on-click="{{ workYes }}" style="background: {{accent}}; color: #EEF6DF; border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 18px 44px; border-radius: 999px">Yes</button>
+<button class="glit" sc-camel-on-click="{{ workNo }}" style="background: #F8FBF1; color: #1F2747; border: 3px solid #1F2747; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 22px; padding: 15px 44px; border-radius: 999px; {{ workNoStyle }}">No</button>
+</div>
+</sc-if>
+<sc-if value="{{ workDone }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-family: 'Fraunces', serif; font-size: 40px; font-weight: 600; color: {{accent}}">Thank you, love. This rose is for you.</p></sc-if>
+</div>
+</div>
+</div>
+<div aria-hidden="true" style="background: #D2E8AE; line-height: 0"><svg sc-camel-view-box="0 0 1440 70" sc-camel-preserve-aspect-ratio="none" width="100%" height="56" style="display: block"><path d="M0 35 C180 0 360 70 540 35 C720 0 900 70 1080 35 C1260 0 1350 20 1440 35 V70 H0 Z" fill="#596498"></path></svg></div>
+<div style="background: #596498; color: #EEF6DF">
+<div class="pg" style="max-width: 900px; margin: 0 auto; padding: 24px; gap: 20px; text-align: center">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 40px"><img src="birthday-assets/head-pat.webp" alt="A cartoon girl patting a boy's hair" style="width: min(240px, 30vh); max-width: 100%; filter: drop-shadow(0 8px 14px rgba(31,39,71,0.28)); height: auto"></div>
+<h2 style="margin: 0; font-family: 'Fraunces', serif; font-size: min(60px, 7vh, 8vw); font-weight: 600; line-height: 1.15; color: #D2E8AE">Happy birthday to my biggest gift of the year</h2>
+</div>
+</div>
+<div aria-hidden="true" style="background: #596498; line-height: 0"><svg sc-camel-view-box="0 0 1440 70" sc-camel-preserve-aspect-ratio="none" width="100%" height="56" style="display: block"><path d="M0 20 C240 70 480 0 720 35 C960 70 1200 0 1440 30 V70 H0 Z" fill="#DCEAF4"></path></svg></div>
+<section class="pg birthday-feedback" aria-label="Are you happy with me?">
+  <h2>Are you happy with me?</h2>
+  <div class="feedback-actions">
+    <button type="button" data-feedback-yes="">Yes</button>
+    <button type="button" class="feedback-no">No</button>
+  </div>
+  <dialog class="flowers-dialog" aria-label="Flowers for you">
+    <form method="dialog"><button class="flowers-close" aria-label="Close flowers" autofocus>×</button></form>
+    <img src="Here%20Ya%20Flowers.jpeg" alt="Cat holding a bouquet of roses">
+  </dialog>
+</section>
+<div aria-hidden="true" style="background: #DCEAF4; line-height: 0"><svg sc-camel-view-box="0 0 1440 70" sc-camel-preserve-aspect-ratio="none" width="100%" height="56" style="display: block"><path d="M0 20 C240 70 480 0 720 35 C960 70 1200 0 1440 30 V70 H0 Z" fill="#EEF6DF"></path></svg></div>
+<div class="pg" style="padding: 24px; gap: 20px; text-align: center; font-size: 20px"><img src="birthday-assets/heart-monkey.webp" alt="A monkey in a pink party hat making a heart with its hands" style="width: min(280px, 38vh); filter: drop-shadow(0 8px 14px rgba(31,39,71,0.28)); height: auto">Made with love and craziness by Kallu<a class="ending-link" href="Birthday%20memories.html">One last gift</a></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;accent&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#596498&quot;},&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:10500}}">
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+if (typeof window !== "undefined") { window.addEventListener("scroll", () => { const d = document.documentElement, mx = (d.scrollHeight - window.innerHeight) || 1, p = Math.min(100, Math.max(0, Math.round(window.scrollY / mx * 100))); if (p !== this.state.scrollPct) this.setState({ scrollPct: p }); }, { passive: true }); }
+this.birthdayIso = "2020-01-01T00:00:00+05:30"; // set his birthday here, like 2026-12-31T00:00:00+05:30 (empty = countdown off)
+this.cdTarget = Date.parse(this.birthdayIso) || 0;
+const fc = ["#F8FBF1", "#D2E8AE", "#B3DCD6", "#739CBD", "#F4B63F", "#8E9BD0"], ctr = [[20, 30], [50, 22], [80, 32], [30, 64], [70, 62], [50, 46]];
+this.fw = [];
+ctr.forEach((c, b) => { for (let i = 0; i < 18; i++) { const a = i / 18 * 6.283, d = 90 + Math.round(Math.random() * 70); this.fw.push({ style: "position: absolute; left: " + c[0] + "%; top: " + c[1] + "%; width: 7px; height: 7px; border-radius: 50%; background: " + fc[(b + i) % 6] + "; box-shadow: 0 0 8px " + fc[(b + i) % 6] + "; --dx: " + Math.round(Math.cos(a) * d) + "px; --dy: " + Math.round(Math.sin(a) * d) + "px; animation: burst 1.8s ease-out " + (b * 0.55).toFixed(2) + "s infinite; pointer-events: none" }); } });
+this.letterCode = "42927";
+if (typeof window !== "undefined") { window.addEventListener("keydown", (e) => { if (!this.state.pcOpen) return; if (/^[0-9]$/.test(e.key)) this.pcPress(e.key); else if (e.key === "Backspace") this.setState({ pcVal: (this.state.pcVal || "").slice(0, -1), pcErr: "" }); else if (e.key === "Escape") this.setState({ pcOpen: false, pcVal: "", pcErr: "" }); }); }
+this.birthdaySongUrl = ""; // paste an uploaded Happy Birthday mp3 link here to play it instead of the tune
+this.state = { showSurprise: false, pcOpen: false, pcVal: "", pcErr: "", cdPhase: (this.cdTarget && this.cdTarget > Date.now()) ? 1 : 0, cdNow: Date.now(), sstep: 1, blown: false, cakeOut: false, wheelDeg: 0, spinning: false, wheelRes: -1, scrollPct: 0, gift: 0, letterOpen: false, loveYes: false, love: { x: 0, y: 0, n: 0 }, workNoGone: false, workYes: false };
+if (this.state.cdPhase === 1 && typeof window !== "undefined") {
+  const timer = setInterval(() => {
+    const now = Date.now();
+    if (now >= this.cdTarget) {
+      clearInterval(timer);
+      this.setState({ cdPhase: 2, cdNow: now });
+      return;
+    }
+    this.setState({ cdNow: now });
+  }, 1000);
+}
+}
+pcPress(d) {
+const n = (this.state.pcVal || "") + d;
+if (n.length < 5) { this.setState({ pcVal: n, pcErr: "" }); return; }
+if (n === this.letterCode) this.setState({ pcOpen: false, letterOpen: true, pcVal: "", pcErr: "" });
+else this.setState({ pcVal: "", pcErr: "Wrong passcode. Nice try!" });
+}
+pcVals() {
+const st = this.state, set = (o) => this.setState(o), v = st.pcVal || "";
+const keys = ["1", "2", "3", "4", "5", "6", "7", "8", "9"].map((d) => ({ label: d, press: () => this.pcPress(d) })).concat([{ label: "C", press: () => set({ pcVal: "", pcErr: "" }) }, { label: "0", press: () => this.pcPress("0") }, { label: "<", press: () => set({ pcVal: v.slice(0, -1), pcErr: "" }) }]);
+const dots = [0, 1, 2, 3, 4].map((i) => ({ style: "width: 18px; height: 18px; border-radius: 50%; border: 3px solid #1F2747; background: " + (i < v.length ? "#1F2747" : "transparent") }));
+return { pcOpenOn: !!st.pcOpen, pcKeys: keys, pcDots: dots, pcErr: st.pcErr || "", pcHasErr: !!st.pcErr, pcCancel: () => set({ pcOpen: false, pcVal: "", pcErr: "" }) };
+}
+playSong() {
+if (this.birthdaySongUrl) { try { new Audio(this.birthdaySongUrl).play(); } catch (e) {} return; }
+try {
+const AC = window.AudioContext || window.webkitAudioContext, ctx = new AC();
+const f = { G4: 392, A4: 440, B4: 493.88, C5: 523.25, D5: 587.33, E5: 659.25, F5: 698.46, G5: 783.99 };
+const seq = [['G4',.75],['G4',.25],['A4',1],['G4',1],['C5',1],['B4',2],['G4',.75],['G4',.25],['A4',1],['G4',1],['D5',1],['C5',2],['G4',.75],['G4',.25],['G5',1],['E5',1],['C5',1],['B4',1],['A4',1],['F5',.75],['F5',.25],['E5',1],['C5',1],['D5',1],['C5',2]];
+let t = ctx.currentTime + 0.1;
+seq.forEach(([n, b]) => { const o = ctx.createOscillator(), g = ctx.createGain(), d = b * 0.42; o.type = 'triangle'; o.frequency.value = f[n]; g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.25, t + 0.03); g.gain.exponentialRampToValueAtTime(0.0001, t + d * 0.95); o.connect(g); g.connect(ctx.destination); o.start(t); o.stop(t + d); t += d; });
+setTimeout(() => ctx.close().catch(() => {}), (t - ctx.currentTime) * 1000 + 50);
+} catch (e) {}
+}
+cdVals() {
+const st = this.state, ph = st.cdPhase || 0, diff = Math.max(0, (this.cdTarget || 0) - (st.cdNow || Date.now())), p2 = (n) => (n < 10 ? "0" : "") + n;
+return { cdLocked: ph === 1 || ph === 2, cdPhase1: ph === 1, cdPhase2: ph === 2, cdDays: p2(Math.floor(diff / 864e5)), cdHours: p2(Math.floor(diff / 36e5) % 24), cdMins: p2(Math.floor(diff / 6e4) % 60), cdSecs: p2(Math.floor(diff / 1e3) % 60), fwParts: this.fw || [], unlockSite: () => this.setState({ cdPhase: 3 }), rootLock: (ph === 1 || ph === 2) ? "height: 100vh; overflow: hidden" : "" };
+}
+playWheelSound() {
+  try {
+    const AudioContext = window.AudioContext || window.webkitAudioContext;
+    if (!AudioContext) return;
+    const context = new AudioContext();
+    context.resume().catch(() => {});
+    const start = context.currentTime + 0.02;
+    const playNote = (frequency, offset, duration, volume) => {
+      const note = context.createOscillator();
+      const gain = context.createGain();
+      const time = start + offset;
+      note.type = "triangle";
+      note.frequency.value = frequency;
+      gain.gain.setValueAtTime(volume, time);
+      gain.gain.exponentialRampToValueAtTime(0.001, time + duration);
+      note.connect(gain);
+      gain.connect(context.destination);
+      note.start(time);
+      note.stop(time + duration);
+    };
+    for (let i = 0; i < 22; i++) {
+      playNote(340 + (i % 2) * 75, 3.45 * Math.pow(i / 21, 1.9), 0.035, 0.045);
+    }
+    [440, 554.37, 659.25].forEach((frequency, index) => {
+      playNote(frequency, 3.64 + index * 0.11, 0.16, 0.065);
+    });
+    setTimeout(() => context.close().catch(() => {}), 4200);
+  } catch (error) {
+    // The wheel remains playable when audio is unavailable.
+  }
+}
+fun4Vals() {
+const st = this.state, set = (o) => this.setState(o), deg = st.wheelDeg || 0, r = st.wheelRes, pct = st.scrollPct || 0;
+const prizes = [["A big hug", "Redeem now. Sneha is already running."], ["Food on me", "Sneha pays. Once. Do not get used to it."], ["A roast of Sneha", "You may say one mean thing. Just one."], ["Nothing", "The wheel is broke too. Like the wallet cat."], ["A movie night", "You pick the movie. Sneha picks the snacks."], ["A forehead kiss", "Delivered by Sneha. Tap your forehead."], ["Sneha's fries", "Exactly 1 fry. Choose it wisely."], ["Spin again", "Greedy. Fine."], ["Our proper first date", "Finally! Pick a day. Sneha will be there."], ["A back rub", "30 seconds. Sneha has tiny hands."]];
+return {
+wheelStyle: "width: 100%; transition: transform 3.6s cubic-bezier(0.17, 0.67, 0.15, 1); transform: rotate(" + deg + "deg)",
+spinWheel: () => { if (st.spinning) return; const idx = Math.floor(Math.random() * 10), R = Math.ceil(deg / 360) * 360 + 1800 + (360 - (idx * 36 + 18)); set({ wheelDeg: R, spinning: true, wheelRes: -1 }); this.playWheelSound(); setTimeout(() => set({ spinning: false, wheelRes: idx }), 3700); },
+wheelBtn: st.spinning ? "Spinning..." : "Spin the wheel", wheelShow: r >= 0, wheelTitle: r >= 0 ? "You won: " + prizes[r][0] : "", wheelNote: r >= 0 ? prizes[r][1] : "",
+cakeOutOn: !!st.cakeOut, cakePictureState: st.cakeOut ? "is-out" : "", cakeLit: !st.cakeOut, blowCake: () => { try { const AC=window.AudioContext||window.webkitAudioContext; if(AC){ const ctx=new AC(), o=ctx.createOscillator(), g=ctx.createGain(); o.type='sine'; o.frequency.setValueAtTime(523.25,ctx.currentTime); o.frequency.exponentialRampToValueAtTime(261.63,ctx.currentTime+.45); g.gain.setValueAtTime(.07,ctx.currentTime); g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.5); o.connect(g); g.connect(ctx.destination); o.start(); o.stop(ctx.currentTime+.55); setTimeout(()=>ctx.close(),700); } } catch(e){} set({ cakeOut: true }); }, relight: () => set({ cakeOut: false }), scrollBarStyle: "height: 100%; background: #596498; transition: width 0.15s; width: " + pct + "%",
+scrollMsg: pct < 10 ? "Your gift is at the end. Keep scrolling." : pct < 50 ? "Still going... keep scrolling." : pct < 90 ? "Almost at the gift..." : "You made it! The gift is you."
+};
+}
+extra() {
+const st = this.state, set = (o) => this.setState(o), lv = st.love;
+const cols = ['#596498', '#739CBD', '#447D51', '#D2E8AE', '#B3DCD6', '#F8FBF1'];
+const parts = Array.from({ length: 30 }, (_, i) => { const a = i / 30 * 6.283, d = 240 + (i % 5) * 70; return { style: 'position: absolute; left: 50%; top: 42%; width: ' + (10 + i % 3 * 4) + 'px; height: ' + (16 + i % 4 * 4) + 'px; border-radius: ' + (i % 2 ? '50%' : '3px') + '; background: ' + cols[i % 6] + '; --dx: ' + Math.round(Math.cos(a) * d) + 'px; --dy: ' + Math.round(Math.sin(a) * d * 0.8 - 90) + 'px; animation: burst 1.7s ease-out ' + (i % 6 * 0.05) + 's both' }; });
+return {
+sstep1: st.sstep === 3, sWish: st.sstep === 1, sCat: st.sstep === 2, wishNext: () => set({ sstep: 2 }), catNext: () => set({ sstep: 3 }), blown: !!st.blown, candlesLit: !st.blown, blow: () => set({ blown: true }), surpriseNext: () => set({ showSurprise: false }), showMasha: !st.loveYes && lv.n >= 3,
+...this.fun4Vals(), ...this.cdVals(), ...this.pcVals(),
+giftOpen: st.gift > 0, gift1: st.gift === 1, gift2: st.gift === 2, gift3: st.gift === 3, parts,
+openGift: () => { set({ gift: 1 }); this.playSong(); },
+next1: () => set({ gift: 2 }), next2: () => set({ gift: 3 }), giftClose: () => set({ gift: 0 }),
+letterOpen: st.letterOpen, openLetter: () => set({ pcOpen: true, pcVal: "", pcErr: "" }), closeLetter: () => set({ letterOpen: false }),
+loveAsk: !st.loveYes, loveDone: st.loveYes, loveYes: () => set({ loveYes: true }),
+loveNo: () => { const s = lv.x > 0 ? -1 : 1; set({ love: { x: Math.round(s * (140 + Math.random() * 130)), y: Math.round((Math.random() * 2 - 1) * 90), n: lv.n + 1 } }); },
+yesStyle: 'transform: scale(' + Math.min(1 + lv.n * 0.12, 1.8) + '); transition: transform 0.4s',
+noStyle: 'position: relative; display: inline-block; transform: translate(' + lv.x + 'px, ' + lv.y + 'px); transition: transform 0.8s cubic-bezier(0.3, 1.5, 0.5, 1)',
+showSpider: lv.n > 0,
+workAsk: !st.workYes, workDone: st.workYes, workYes: () => set({ workYes: true, workNoGone: true }), workNo: () => set({ workNoGone: true }),
+workNoStyle: st.workNoGone ? 'transform: translate(620px, -380px) rotate(720deg) scale(0.2); opacity: 0; pointer-events: none; transition: all 0.9s ease-in' : 'transition: all 0.9s ease-in'
+};
+}
+renderVals() {
+return {
+...this.extra(), accent: this.props.accent ?? '#596498',
+showSurprise: this.state.showSurprise,
+openSurprise: () => this.setState({ showSurprise: true, sstep: 1, blown: false })
+};
+}
+}
 </script>
+
+
+
+<script>
+document.addEventListener('click', (event) => {
+  const yesButton = event.target.closest('[data-feedback-yes]');
+  if (!yesButton) return;
+
+  const flowers = yesButton.closest('.birthday-feedback').querySelector('.flowers-dialog');
+  if (!flowers.open) flowers.showModal();
+});
+</script>
+<noscript>
+  <div style="position:fixed;bottom:12px;left:12px;font:13px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;color:#999;background:rgba(255,255,255,0.9);padding:6px 12px;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,0.08);z-index:10000;">
+    This page requires JavaScript to display.
+  </div>
+</noscript>
 </body>
 </html>
