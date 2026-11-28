@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday</title>
+</head>
+<body>
+<a id="birthday-page" href="./Happy%20Birthday%20Page%20%E2%80%93%20Birthday%20page%20%281%29.html">Open the birthday page</a>
+<script>
+  const page = new URL(document.getElementById('birthday-page').href);
+  page.search = window.location.search;
+  page.hash = window.location.hash;
+  window.location.replace(page);
+</script>
+</body>
+</html>
